@@ -10,6 +10,7 @@ Please feel free to Pull Requests, email Katsuya Ito (katsuya1ito@gmail.com)
   - [Awesome-Deep-Learning-Resources (by guillaume-chevalier)](https://github.com/guillaume-chevalier/Awesome-Deep-Learning-Resources) 115 Links 2 Contributors
   - [awesome-deeplearning-resources (by endymecy)](https://github.com/endymecy/awesome-deeplearning-resources) 911 Links 10 Contributors
   - [awesome-artificial-intelligence (by owainlewis)](https://github.com/owainlewis/awesome-artificial-intelligence) 152 Links 47 Contributors
+  - [awesome-embodied-ai (by fendouai)](https://github.com/fendouai/awesome-embodied-ai) 2000 Links 1 Contributor
   - [Awesome-CoreML-Models (by likedan)](https://github.com/likedan/Awesome-CoreML-Models) 137 Link 6 Contributors
 - Datasets
   - [awesome-public-datasets (by awesomedata)](https://github.com/awesomedata/awesome-public-datasets) 760 Links 163 Contributors
